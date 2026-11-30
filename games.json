@@ -24,6 +24,29 @@
       }
     },
     {
+      "id": "catring",
+      "name": "Cat Ring",
+      "android": "com.kaleapp.catring",
+      "ios": "6834898882",
+      "icon": "https://play-lh.googleusercontent.com/LDQVwDGmQ4b_ubTUyY9I9SfyRAfFe7PrCQ6LKdR5FMCbdH9io_0J0NFRHfuYZq7Hs45c_uo5w_K93O9dLdjorQ=s256",
+      "age": 3,
+      "text": {
+        "tr": "Peluş halkaları döndür, kediyi kurtar. Her gün yeni bulmaca.",
+        "en": "Rotate plush rings and set the cat free. A new puzzle every day.",
+        "es": "Gira los anillos de peluche y libera al gato. Un puzle nuevo cada día.",
+        "pt": "Gire os anéis de pelúcia e liberte o gato. Um quebra-cabeça novo todo dia.",
+        "de": "Drehe Plüschringe und befreie die Katze. Jeden Tag ein neues Rätsel.",
+        "fr": "Tourne les anneaux en peluche et libère le chat. Un nouveau puzzle chaque jour.",
+        "it": "Ruota gli anelli di peluche e libera il gatto. Un nuovo puzzle ogni giorno.",
+        "ru": "Вращай плюшевые кольца и освободи котика. Новая головоломка каждый день.",
+        "id": "Putar cincin boneka dan bebaskan kucingnya. Teka-teki baru setiap hari.",
+        "vi": "Xoay vòng bông, giải cứu chú mèo. Câu đố mới mỗi ngày.",
+        "ja": "ふわふわリングを回して猫を助けよう。毎日新しいパズル。",
+        "ko": "푹신한 링을 돌려 고양이를 구하세요. 매일 새로운 퍼즐.",
+        "zh": "旋转毛绒圆环，救出猫咪。每天都有新谜题。"
+      }
+    },
+    {
       "id": "blockboom",
       "name": "Block Boom",
       "android": "com.kaleapp.blockpuzzle",
@@ -93,6 +116,29 @@
       }
     },
     {
+      "id": "marblaze",
+      "name": "Marblaze",
+      "android": "com.PandaAzStudio.Circlism",
+      "ios": "",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha9wI_yYvF2-NY9izBPdk2m7CyPzFaiZNR7IyrAMFg7T6_MJbdx_GKDQ4rWrj6KLkmy6bNGgzDeBTMXGEA7zYuyd3sGcRE=s256",
+      "age": 3,
+      "text": {
+        "tr": "Gökyüzünde bilye yarışı: engelleri aş, rakip topları geç!",
+        "en": "Marble race in the sky: dodge obstacles, beat rival balls!",
+        "es": "Carrera de canicas en el cielo: esquiva obstáculos, ¡gana a las bolas rivales!",
+        "pt": "Corrida de bolinhas no céu: desvie dos obstáculos, vença as bolas rivais!",
+        "de": "Murmelrennen im Himmel: Hindernissen ausweichen, Rivalen schlagen!",
+        "fr": "Course de billes dans le ciel : évite les obstacles, bats les billes rivales !",
+        "it": "Corsa di biglie nel cielo: schiva gli ostacoli, batti le biglie rivali!",
+        "ru": "Гонка шариков в небе: уклоняйся от препятствий, обгоняй соперников!",
+        "id": "Balapan kelereng di langit: hindari rintangan, kalahkan bola lawan!",
+        "vi": "Đua bi trên bầu trời: né chướng ngại vật, vượt mặt bi đối thủ!",
+        "ja": "空のビー玉レース：障害物をかわしてライバルに勝て！",
+        "ko": "하늘 위 구슬 레이스: 장애물을 피하고 라이벌을 제쳐라!",
+        "zh": "空中弹珠竞速：躲避障碍，超越对手弹珠！"
+      }
+    },
+    {
       "id": "warchess",
       "name": "War Chess",
       "android": "com.kaleapp.warchess",
@@ -100,19 +146,19 @@
       "icon": "https://play-lh.googleusercontent.com/y4UZvaDFpGe02kxCK-gYztTkZeLWHwhZgw7LYTMkaZ9Q-5Xtzma1_L3cmBDFTvkaZkpqGl9va4T4p2b2gzg1dA=s256",
       "age": 16,
       "text": {
-        "tr": "Gerçek zamanlı satranç stratejisi: taş koy, şahı yık!",
-        "en": "Real-time chess strategy: drop pieces, destroy the king!",
-        "es": "Estrategia de ajedrez en tiempo real: coloca piezas, ¡derriba al rey!",
-        "pt": "Estratégia de xadrez em tempo real: coloque peças, destrua o rei!",
-        "de": "Schachstrategie in Echtzeit: Figuren setzen, den König stürzen!",
-        "fr": "Stratégie d'échecs en temps réel : place tes pièces, renverse le roi !",
-        "it": "Strategia di scacchi in tempo reale: piazza i pezzi, abbatti il re!",
-        "ru": "Шахматная стратегия в реальном времени: ставь фигуры, сокруши короля!",
-        "id": "Strategi catur waktu nyata: taruh bidak, hancurkan raja!",
-        "vi": "Chiến thuật cờ vua thời gian thực: thả quân, hạ gục vua!",
-        "ja": "リアルタイムのチェス戦略：駒を置いて、キングを倒せ！",
-        "ko": "실시간 체스 전략: 기물을 놓고 킹을 무너뜨려라!",
-        "zh": "实时国际象棋策略：落子布阵，击溃国王！"
+        "tr": "Gerçek zamanlı satranç savaşı, 366 mat bulmacası ve yapay zekâya karşı satranç.",
+        "en": "Real-time chess battles, 366 mate-in-2 puzzles and chess vs AI.",
+        "es": "Batallas de ajedrez en tiempo real, 366 mates en dos y ajedrez contra la IA.",
+        "pt": "Batalhas de xadrez em tempo real, 366 mates em dois e xadrez contra a IA.",
+        "de": "Echtzeit-Schachschlachten, 366 Matt-in-2-Rätsel und Schach gegen die KI.",
+        "fr": "Batailles d'échecs en temps réel, 366 mats en deux et échecs contre l'IA.",
+        "it": "Battaglie di scacchi in tempo reale, 366 matti in due e scacchi contro l'IA.",
+        "ru": "Шахматные битвы в реальном времени, 366 задач на мат в два хода и игра с ИИ.",
+        "id": "Pertempuran catur waktu nyata, 366 teka-teki mat dua langkah, dan catur lawan AI.",
+        "vi": "Đại chiến cờ vua thời gian thực, 366 thế chiếu hết 2 nước và đấu cờ với AI.",
+        "ja": "リアルタイムのチェスバトル、2手詰め366問、AIとの対局。",
+        "ko": "실시간 체스 전투, 2수 메이트 퍼즐 366개, AI와의 체스 대국.",
+        "zh": "实时国际象棋大战、366道两步杀谜题，还能与AI对弈。"
       }
     }
   ]
